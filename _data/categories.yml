@@ -1,0 +1,15 @@
+- name: Downloading
+  slug: downloading
+  description: "Guides for finding the official product page, checking availability, and downloading AOL Desktop Gold safely."
+
+- name: Installing
+  slug: installing
+  description: "Step-by-step information for preparing a computer and completing AOL Desktop Gold setup."
+
+- name: Reinstalling
+  slug: reinstalling
+  description: "Guidance for reinstalling the application, checking account access, and resolving common restoration issues."
+
+- name: Login
+  slug: login
+  description: "Help understanding sign-in steps, account credentials, and common AOL Desktop Gold login issues."
