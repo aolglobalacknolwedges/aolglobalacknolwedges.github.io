@@ -1,0 +1,1 @@
+<nav class="category-nav" aria-label="Help topics">{% for cat in site.data.categories %}<a href="{{ '/category/' | append: cat.slug | append: '/' | relative_url }}">{{ cat.name }}</a>{% endfor %}</nav>

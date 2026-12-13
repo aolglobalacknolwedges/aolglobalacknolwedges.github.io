@@ -1,0 +1,1 @@
+<aside class="sidebar"><h2>Browse topics</h2>{% for cat in site.data.categories %}<a href="/category/{{ cat.slug }}/">{{ cat.name }}</a>{% endfor %}<hr><h2>Popular guides</h2>{% assign popular = site.posts | sort: 'title' %}{% for post in popular limit:6 %}<a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a>{% endfor %}</aside>
