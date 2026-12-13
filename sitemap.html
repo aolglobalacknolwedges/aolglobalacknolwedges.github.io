@@ -1,0 +1,6 @@
+---
+layout: default
+title: HTML Sitemap
+permalink: /sitemap.html
+---
+<h1>HTML Sitemap</h1><h2>Categories</h2><ul>{% for c in site.data.categories %}<li><a href="{{ '/category/' | append: c.slug | append: '/' | relative_url }}">{{ c.name }}</a></li>{% endfor %}</ul><h2>All articles</h2><ul>{% assign all_posts = site.posts | sort: 'title' %}{% for p in all_posts %}<li><a href="{{ p.url | relative_url }}">{{ p.title | escape }}</a></li>{% endfor %}</ul>

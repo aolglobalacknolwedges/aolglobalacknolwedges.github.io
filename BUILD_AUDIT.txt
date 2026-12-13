@@ -1,0 +1,6 @@
+Article files: 529
+Category counts: {'Downloading': 67, 'Installing': 159, 'Login': 104, 'Reinstalling': 199}
+Article body word count range (including headings): 1268-1412
+All 529 articles fall within 1,200-1,500 words.
+All 529 article permalinks are unique.
+SEO descriptions: max 139 characters.

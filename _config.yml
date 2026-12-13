@@ -1,0 +1,26 @@
+title: AOL Desktop Gold Help Guides
+description: Independent informational guides about AOL Desktop Gold downloading, installing, reinstalling, and login topics.
+url: "https://aolglobalacknolwedges.github.io"
+baseurl: ""
+lang: en-US
+markdown: kramdown
+permalink: /:categories/:title/
+timezone: America/New_York
+future: true
+plugins:
+  - jekyll-feed
+defaults:
+  - scope:
+      path: ""
+      type: "posts"
+    values:
+      layout: article
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - README.md
+  - vendor
+  - .github
+include:
+  - sitemap.rst
+  - sitemap.atom
