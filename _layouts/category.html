@@ -1,0 +1,4 @@
+---
+layout: default
+---
+{% include breadcrumbs.html %}<section class="category-hero"><p class="eyebrow">HELP TOPIC</p><h1>{{ page.title | escape }}</h1><p>{{ page.description }}</p></section><div class="article-grid">{% assign matching = site.posts | where: "category", page.category_name | sort: "title" %}{% for post in matching %}<article class="article-card"><span class="card-category">{{ post.category }}</span><h2><a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a></h2><p>{{ post.description | escape }}</p><a class="read-link" href="{{ post.url | relative_url }}">Read guide →</a></article>{% endfor %}</div><p class="category-count">{{ matching | size }} articles in this category.</p>
