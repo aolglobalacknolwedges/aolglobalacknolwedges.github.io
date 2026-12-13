@@ -1,0 +1,15 @@
+---
+layout: null
+permalink: /sitemap.txt
+---
+{{ site.url }}/
+
+{% for page in site.pages %}
+{% unless page.url contains 'sitemap' %}
+{{ page.url | absolute_url }}
+{% endunless %}
+{% endfor %}
+
+{% for post in site.posts %}
+{{ post.url | absolute_url }}
+{% endfor %}
